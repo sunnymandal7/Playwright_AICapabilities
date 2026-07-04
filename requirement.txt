@@ -1,0 +1,11 @@
+# Core testing
+pytest
+playwright
+pytest-playwright
+
+# AI healing
+anthropic
+google-genai
+
+# Environment variables
+python-dotenv
